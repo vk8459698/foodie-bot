@@ -11,7 +11,7 @@ import os
 # Initialize Groq client
 @st.cache_resource
 def init_groq_client():
-    api_key = os.getenv("GROQ_API_KEY", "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")
+    api_key = os.getenv("GROQ_API_KEY", "YOUR_API_KEY_HERE")
     return Groq(api_key=api_key)
 
 client = init_groq_client()
